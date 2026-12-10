@@ -1,6 +1,6 @@
 """
 Project 1: Stochastic simulation of mRNA variability in a single gene: Constant versus switching expression
-Author: Kwame Asante
+Author: Kwame
 Date Start: 10-12-2026
 
 """
