@@ -1,7 +1,7 @@
 # Project-1 README
 
 # Title: Stochastic simulation of mRNA variability in a single gene: Constitutive versus switching expression
-Author: Kwame Asante
+Author: Kwame
 
 Date Start: 10-12-2026
 
